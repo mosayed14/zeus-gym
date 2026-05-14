@@ -45,8 +45,7 @@
 
             <!-- Plans Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-                @forelse($plans)
-                    @foreach($plans as $plan)
+                @forelse($plans as $plan)
                         <div class="plan-card glass-morphism-dark rounded-xl p-6 relative">
                             <!-- Popular Badge -->
                             @if($plan->is_popular)
@@ -111,7 +110,6 @@
                                 Select Plan
                             </button>
                         </div>
-                    @endforeach
                 @empty
                     <div class="col-span-full text-center">
                         <div class="glass-morphism-dark rounded-xl p-8">
